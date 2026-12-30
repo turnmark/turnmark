@@ -15,7 +15,7 @@ use Symfony\Component\BrowserKit\HttpBrowser;
  *
  * The site holds back a request that claims a Chrome older than its floor, and that floor rises
  * with Chrome's release calendar, so a pinned version falls behind. The version is extrapolated
- * from the date instead: one major every four weeks from a known release, plus a lead, because
+ * from the date instead: one major every two weeks from a known release, plus a lead, because
  * claiming a newer version costs nothing while an older one slows every request.
  *
  * @author shimomo
@@ -25,17 +25,17 @@ final class HttpBrowserFactory
     /**
      * @var int
      */
-    private const int ANCHOR_MAJOR = 151;
+    private const int ANCHOR_MAJOR = 160;
 
     /**
      * @var non-empty-string
      */
-    private const string ANCHOR_DATE = '2026-07-28';
+    private const string ANCHOR_DATE = '2027-01-05';
 
     /**
      * @var int
      */
-    private const int RELEASE_INTERVAL_DAYS = 28;
+    private const int RELEASE_INTERVAL_DAYS = 14;
 
     /**
      * @var int
