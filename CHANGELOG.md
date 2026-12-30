@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## [0.10.2] - 2026-12-30
+
+- docs: drop the signature lines from the 0.10.1 changelog
+- fix: keep the Chrome version in browser headers ahead of stable releases
+- ci: drop the scope from Dependabot commit messages
+- chore: update CHANGELOG.md
+
+
 ## [0.10.1] - 2026-10-02
 
 - fix: derive the spoofed Chrome version from the date instead of pinning it
